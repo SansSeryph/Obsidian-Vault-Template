@@ -1,0 +1,1 @@
+- [ ] #task/recurring/weekly Plan schedule  [repeat:: every week on Sunday when done]  [created:: 2025-09-13]  [start:: 2025-09-14]

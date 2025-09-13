@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "3c6a091b9274dc2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1f895c1a4b1e74f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ffb1e5577dce91ea",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ba5b1561b034bbf7",
+    "type": "split",
+    "children": [
+      {
+        "id": "392b16d7a7123dd1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd2c1cf2fc304f13",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "640fa478d849902b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c44b5bca23445a73",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 256
+  },
+  "right": {
+    "id": "d467d014e00622f2",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ad6ef318f9189ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38c0505f179a1e6c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3e3bba80115e9f31",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c4b60959051d10d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Daily Notes/2025/09 - September/2025-09-01.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-09-01"
+            }
+          },
+          {
+            "id": "b59b129c90eed361",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "72f49f956a5a791e",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {},
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "ffb1e5577dce91ea",
+  "lastOpenFiles": [
+    "Daily Notes/2025/09 - September/2025-09-13.md",
+    "Brain Space/Source Notes/Example Source Note - Your Mind Is a Garden and Your Thoughts Are the Seeds (Poem).md",
+    "Brain Space/Thought Notes/Our minds are gardens with thoughts as seeds.md",
+    "Views/Tasks.md",
+    "Views/Device Setup.md",
+    "Task Files/Weekly Tasks.md",
+    "Task Files/Daily Tasks.md",
+    "Task Files/Misc Recurring Tasks.md",
+    "Projects/Example Project - Bloggin/Research information about cat foods.md",
+    "Projects/Example Project - Bloggin/Write a post about cats.md",
+    "Projects/Example Project - Bloggin",
+    "Daily Notes/2025/09 - September",
+    "Daily Notes/2025",
+    "Views/Tasks (Focused View).md",
+    "Assets/Templates/Views Note Template.md",
+    "Assets/Templates/Thought Note Template.md",
+    "Assets/Templates/Source Note Template.md",
+    "Assets/Templates/Project Task Note Template.md",
+    "Assets/Templates/Permanent Note Template.md",
+    "Assets/Templates/Document Note.md",
+    "Assets/Templates/Daily Note Template.md",
+    "README.md",
+    "Brain Space/Permanent Notes",
+    "Brain Space/Thought Notes",
+    "Brain Space/Source Notes",
+    "adsf.md",
+    "Projects/Operation Bear Run/Research safest countries for trans people.md",
+    "Daily Notes/2025/09 - September/2025-09-11.md",
+    "Daily Notes/2025/09 - September/2025-09-10.md",
+    "Daily Notes/2025/09 - September/2025-09-06.md",
+    "Asssets/Templates.md",
+    "Asssets",
+    "Projects/Sell The Car/Research how to sell a car.md",
+    "Untitled.base",
+    "Task Files",
+    "Projects/DeGooglify"
+  ]
+}

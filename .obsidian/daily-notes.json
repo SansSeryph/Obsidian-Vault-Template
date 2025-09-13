@@ -1,0 +1,6 @@
+{
+  "format": "YYYY/MM - MMMM/YYYY-MM-DD",
+  "folder": "Daily Notes",
+  "template": "Assets/Templates/Daily Note Template",
+  "autorun": true
+}

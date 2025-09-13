@@ -1,0 +1,54 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "Assets/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "Projects",
+      "template": "Assets/Templates/Project Task Note Template.md"
+    },
+    {
+      "folder": "Brain Space/Documents",
+      "template": "Assets/Templates/Document Note.md"
+    },
+    {
+      "folder": "Brain Space/Source Notes",
+      "template": "Assets/Templates/Source Note Template.md"
+    },
+    {
+      "folder": "Brain Space/Permanent Notes",
+      "template": "Assets/Templates/Permanent Note Template.md"
+    },
+    {
+      "folder": "Brain Space/Thought Notes",
+      "template": "Assets/Templates/Thought Note Template.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1
+}
